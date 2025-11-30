@@ -1,0 +1,35 @@
+{
+  "name": "workshop-dex",
+  "version": "1.0.0",
+  "description": "Simple DEX with Vault Pattern",
+  "author": "Dani Lipari",
+  "license": "MIT",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy:simple": "hardhat run scripts/deploy-simple.ts --network hardhat",
+    "deploy:vault": "hardhat run scripts/deploy-vault.ts --network hardhat",
+    "deploy:simple:sepolia": "hardhat run scripts/deploy-simple.ts --network sepolia",
+    "deploy:vault:sepolia": "hardhat run scripts/deploy-vault.ts --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.7",
+    "@nomicfoundation/hardhat-ethers": "^3.0.6",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "@types/chai": "^4.3.16",
+    "@types/mocha": "^10.0.7",
+    "@types/node": "^20.14.9",
+    "chai": "^4.4.1",
+    "hardhat": "^2.22.6",
+    "ts-node": "^10.9.2",
+    "typechain": "^8.3.2",
+    "typescript": "^5.5.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.13.1"
+  }
+}
